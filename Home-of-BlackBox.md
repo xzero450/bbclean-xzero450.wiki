@@ -14,3 +14,4 @@ what's new:
 
 3. possibility of hiding window from windows task list (similar to sawfish's "ignore window"). the user does not interact normally with those windows. useful for running logs etc.
 
+
