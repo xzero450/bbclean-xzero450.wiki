@@ -8,6 +8,7 @@ contains latest stable 1.17.1 version of bbLean from xzero450
 * **devel**
 
 what's new:
+
 1. new build system using cmake (mingw and visual studio in 32 and 64 bits)
 
 2. possibility of 2d desktop (workspace movement up, down, left, right)
