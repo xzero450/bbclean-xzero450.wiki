@@ -1,10 +1,10 @@
-# Known issues in rc2
-## Firefox
+## Known issues in rc2
+### Firefox
 * Symptoms: History -> Recently closed * is permanently empty, firefox fails to restore a session
 * somehow firefox fails to properly save it's profile when running under blackbox, this happened somewhere between v25 and v26
 * probably we can track this down if we compare firefox' error console's output when running under explorer against the output when running under blackbox
 
-## Core
+### Core
 * Menus
  * icons are fully saturated and not properly sized
 * Workspace
@@ -13,7 +13,7 @@
 * Multimonitor
  * setwindowpos forces positive values for x/y, making screens left of the main unsuable for plugins
 
-## bbLeanSkin
+### bbLeanSkin
 * 32bit application windows on 64bit
  * Symptoms: unskinned windows :(
 * bbLeanSkin flicker
@@ -21,8 +21,8 @@
 * aero wonkyness
  * Symptoms: when aero is turned on, bbleanskin messes up badly. for now it should detect that aero is on and nicely shut itself off
 
-## Theo's plugins
+### Theo's plugins
 * they don't load (fixed in devel-branch)
 
-## bbXO
+### bbXO
 * color-combinations may make it hard to see the playing pieces
