@@ -7,7 +7,7 @@
 ### Core
 * Menus
  * icons are fully saturated and not properly sized
-* Workspace
+* Workspace (probably issues with admin rights)
  * sometimes windows disappear completely when using workspaces, making the feature a russian roulette
  * some windows (like visual studio 2012/2013) refuse to disappear most of the time when switching workspaces
 * Multimonitor
