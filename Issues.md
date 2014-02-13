@@ -12,6 +12,8 @@
  * some windows (like visual studio 2012/2013) refuse to disappear most of the time when switching workspaces
 * Multimonitor
  * setwindowpos forces positive values for x/y, making screens left of the main unsuable for plugins
+* misc
+ * sometimes right clicks on plugins wouldn't work (I disable desktop right click with this line [#disable right-click blackbox.desktop.RightClick: ] in extension.rc.)
 
 ### bbLeanSkin
 * 32bit application windows on 64bit
