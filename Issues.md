@@ -1,12 +1,5 @@
-## Known issues in rc3
-### Firefox
-* Symptoms: History -> Recently closed * is permanently empty, firefox fails to restore a session
-* somehow firefox fails to properly save it's profile when running under blackbox, this happened somewhere between v25 and v26
-* probably we can track this down if we compare firefox' error console's output when running under explorer against the output when running under blackbox
-
 ### Core
 * Menus
- * icons are not auto-sized to their bounding box, so they can "overflow" when iconSize > menutext.height
  * some items set their options accordingly, but the options do not get saved
  * some items so not work as expected (separators)
 * Workspace (probably issues with admin rights)
