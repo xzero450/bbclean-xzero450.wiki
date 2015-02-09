@@ -22,7 +22,8 @@ So a resource specified as `toolbar.*.borderColor: red` applies to `toolbar.bord
 ## Data types
 ### Integer
 A whole positive number.
-Example: borderWidth
+
+Example: `*borderWidth: 2`
 
 ### String
 
