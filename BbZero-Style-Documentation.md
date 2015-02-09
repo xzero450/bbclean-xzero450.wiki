@@ -15,9 +15,9 @@ The format for key-value pairs is: `<key>: <value>`
 Comments start with an exclamation mark (`! This is a comment`)
 
 The key in a resource file can contain the wildcard character `*`, which has the same meaning as in a regular expression (match everything any number of times).
-As a special rule, `.*`, `.*.`, `*.` mean the same thing as `*`.
+As a special rule, `.*`, `.*.` and `*.` mean the same thing as `*`.
 
-So a resource specified as `toolbar*borderColor: red` applies to `toolbar.label.borderColor`, `toolbar.clock.borderColor`, `toolbar.button.borderColor`, ... 
+So a resource specified as `toolbar.*.borderColor: red` applies to `toolbar.borderColor` `toolbar.label.borderColor`, `toolbar.clock.borderColor`, `toolbar.button.borderColor`, ... 
 
 ## Data types
 ### Integer
